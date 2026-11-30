@@ -199,21 +199,21 @@ Mostly **Next.js, React and TypeScript**, backed by **Postgres or Supabase**. I'
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                975 commits         ████████░░░░░░░░░░░░░░░░░   32.98 % 
-🌆 Daytime                891 commits         ████████░░░░░░░░░░░░░░░░░   30.14 % 
-🌃 Evening                647 commits         █████░░░░░░░░░░░░░░░░░░░░   21.89 % 
-🌙 Night                  443 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+🌞 Morning                975 commits         ████████░░░░░░░░░░░░░░░░░   32.91 % 
+🌆 Daytime                888 commits         ███████░░░░░░░░░░░░░░░░░░   29.97 % 
+🌃 Evening                649 commits         █████░░░░░░░░░░░░░░░░░░░░   21.90 % 
+🌙 Night                  451 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   133 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
-Tuesday                  206 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
-Wednesday                305 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
-Thursday                 1271 commits        ███████████░░░░░░░░░░░░░░   43.00 % 
-Friday                   574 commits         █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
-Saturday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
-Sunday                   262 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
+Monday                   138 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
+Tuesday                  200 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+Wednesday                306 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+Thursday                 1274 commits        ███████████░░░░░░░░░░░░░░   43.00 % 
+Friday                   574 commits         █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
+Saturday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
+Sunday                   266 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
 ```
 
 
@@ -221,27 +221,27 @@ Sunday                   262 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               1 hr 31 mins        ███████████████░░░░░░░░░░   59.55 % 
-Markdown                 46 mins             ████████░░░░░░░░░░░░░░░░░   30.49 % 
-SQL                      12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
-Prisma                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+TypeScript               59 mins             ████████████████░░░░░░░░░   62.18 % 
+Markdown                 21 mins             ██████░░░░░░░░░░░░░░░░░░░   22.48 % 
+SQL                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
+Prisma                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               21 repos            █████████░░░░░░░░░░░░░░░░   36.84 % 
-TypeScript               13 repos            ██████░░░░░░░░░░░░░░░░░░░   22.81 % 
-Python                   10 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.54 % 
-C                        2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
-PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+JavaScript               21 repos            █████████░░░░░░░░░░░░░░░░   36.21 % 
+TypeScript               13 repos            ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
+Python                   10 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+HTML                     7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 ```
 
 
 
 
- Last Updated on 29/11/2026 04:58:07 UTC
+ Last Updated on 30/11/2026 05:32:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
