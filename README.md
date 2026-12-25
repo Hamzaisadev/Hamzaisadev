@@ -199,21 +199,21 @@ Mostly **Next.js, React and TypeScript**, backed by **Postgres or Supabase**. I'
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                978 commits         ████████░░░░░░░░░░░░░░░░░   31.34 % 
-🌆 Daytime                992 commits         ████████░░░░░░░░░░░░░░░░░   31.78 % 
-🌃 Evening                682 commits         █████░░░░░░░░░░░░░░░░░░░░   21.85 % 
-🌙 Night                  469 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
+🌞 Morning                983 commits         ████████░░░░░░░░░░░░░░░░░   30.94 % 
+🌆 Daytime                1014 commits        ████████░░░░░░░░░░░░░░░░░   31.92 % 
+🌃 Evening                703 commits         ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
+🌙 Night                  477 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   144 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
-Tuesday                  238 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
-Wednesday                334 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
-Thursday                 1279 commits        ██████████░░░░░░░░░░░░░░░   40.98 % 
-Friday                   628 commits         █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
-Saturday                 218 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
-Sunday                   280 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.97 % 
+Monday                   149 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
+Tuesday                  251 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+Wednesday                347 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+Thursday                 1287 commits        ██████████░░░░░░░░░░░░░░░   40.51 % 
+Friday                   633 commits         █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
+Saturday                 224 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+Sunday                   286 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
 ```
 
 
@@ -221,7 +221,10 @@ Sunday                   280 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    5 hrs 9 mins        ████████████████████░░░░░   81.69 % 
+Image (png)              39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
+TypeScript               20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -237,7 +240,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 04:30:30 UTC
+ Last Updated on 25/12/2026 04:12:41 UTC
 <!--END_SECTION:waka-->
 
 </details>
